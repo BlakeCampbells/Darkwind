@@ -8,9 +8,9 @@
 <rect x="274" y="120" width="196" height="96" rx="8" fill="#d4d4d4" stroke="#d4d4d4" stroke-opacity="0.2"/>
 <text x="274" y="246" fill="#d4d4d4" font-family="Arial" font-size="20" font-weight="bold">Foreground</text>
 <text x="274" y="273" fill="#a5f3fc" font-family="Arial" font-size="18">#D4D4D4</text>
-<rect x="506" y="120" width="196" height="96" rx="8" fill="#757575" stroke="#d4d4d4" stroke-opacity="0.2"/>
+<rect x="506" y="120" width="196" height="96" rx="8" fill="#a8a8a8" stroke="#d4d4d4" stroke-opacity="0.2"/>
 <text x="506" y="246" fill="#d4d4d4" font-family="Arial" font-size="20" font-weight="bold">Comment gray</text>
-<text x="506" y="273" fill="#a5f3fc" font-family="Arial" font-size="18">#757575</text>
+<text x="506" y="273" fill="#a5f3fc" font-family="Arial" font-size="18">#A8A8A8</text>
 <rect x="738" y="120" width="196" height="96" rx="8" fill="#a5f3fc" stroke="#d4d4d4" stroke-opacity="0.2"/>
 <text x="738" y="246" fill="#d4d4d4" font-family="Arial" font-size="20" font-weight="bold">Cyan</text>
 <text x="738" y="273" fill="#a5f3fc" font-family="Arial" font-size="18">#A5F3FC</text>
@@ -26,9 +26,9 @@
 <rect x="274" y="317" width="196" height="96" rx="8" fill="#ffeb82" stroke="#d4d4d4" stroke-opacity="0.2"/>
 <text x="274" y="443" fill="#d4d4d4" font-family="Arial" font-size="20" font-weight="bold">Yellow</text>
 <text x="274" y="470" fill="#a5f3fc" font-family="Arial" font-size="18">#FFEB82</text>
-<rect x="506" y="317" width="196" height="96" rx="8" fill="#059669" stroke="#d4d4d4" stroke-opacity="0.2"/>
+<rect x="506" y="317" width="196" height="96" rx="8" fill="#10b981" stroke="#d4d4d4" stroke-opacity="0.2"/>
 <text x="506" y="443" fill="#d4d4d4" font-family="Arial" font-size="20" font-weight="bold">Emerald</text>
-<text x="506" y="470" fill="#a5f3fc" font-family="Arial" font-size="18">#059669</text>
+<text x="506" y="470" fill="#a5f3fc" font-family="Arial" font-size="18">#10B981</text>
 <rect x="738" y="317" width="196" height="96" rx="8" fill="#20ff00" stroke="#d4d4d4" stroke-opacity="0.2"/>
 <text x="738" y="443" fill="#d4d4d4" font-family="Arial" font-size="20" font-weight="bold">Lime</text>
 <text x="738" y="470" fill="#a5f3fc" font-family="Arial" font-size="18">#20FF00</text>

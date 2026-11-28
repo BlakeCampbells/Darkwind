@@ -67,18 +67,18 @@ These are the main colors defined in Darkwind. Language-specific TextMate rules 
 | --- | --- | --- |
 | Navy | `#111827` | Editor and sidebar background |
 | Foreground | `#D4D4D4` | Default text and punctuation |
-| Comment gray | `#757575` | Comments |
+| Comment gray | `#A8A8A8` | Comments |
 | Cyan | `#A5F3FC` | Variables and HTML tags |
 | Blue | `#60A5FA` | Functions and methods |
 | Violet | `#A78BFA` | Strings |
 | Coral | `#FF7878` | Numbers, constants, attributes |
 | Yellow | `#FFEB82` | Keywords and control flow |
-| Emerald | `#059669` | Types, classes, language variables |
+| Emerald | `#10B981` | Types, classes, language variables |
 | Lime | `#20FF00` | Many operators, symbols, escapes |
 | UI blue | `#007ACC` | Status bar background |
 | Focus amber | `#D47700` | Focus borders |
 
-The icon uses the same navy, cyan, and blue. The theme color definitions are unchanged in this release.
+The focused selection uses `#1E344A`. Invalid syntax uses `#F87171`. Workbench accents such as the active tab border use the deeper emerald `#059669`.
 
 ## Development
 

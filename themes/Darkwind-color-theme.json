@@ -10,7 +10,7 @@
       "foreground": "#ff7878"
     },
     "variable.defaultLibrary": {
-      "foreground": "#059669"
+      "foreground": "#10b981"
     }
   },
   "tokenColors": [
@@ -53,7 +53,7 @@
       "name": "variable.parameter.function.language.special.self.python",
       "scope": "variable.parameter.function.language.special.self.python",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -74,7 +74,7 @@
       "name": "entity.name.lifetime.rust",
       "scope": "entity.name.lifetime.rust",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -123,14 +123,14 @@
       "name": "Comment Markup Link",
       "scope": "comment markup.link",
       "settings": {
-        "foreground": "#757575"
+        "foreground": "#a8a8a8"
       }
     },
     {
       "name": "markup diff",
       "scope": "markup.changed.diff",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -186,7 +186,7 @@
       "name": "math js/ts",
       "scope": "support.constant.math",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -200,7 +200,7 @@
       "name": "js/ts variable.other.constant",
       "scope": "variable.other.constant",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -210,7 +210,7 @@
         "storage.type.object.array.java"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -238,7 +238,7 @@
       "name": "java modifier.import",
       "scope": "storage.modifier.import.java,storage.type.java,storage.type.generic.java",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -322,14 +322,14 @@
       "name": "js/ts module",
       "scope": "support.type.object.module,support.module.node",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
       "name": "entity.name.type.module",
       "scope": "entity.name.type.module",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -536,7 +536,7 @@
       "name": "Namespaces",
       "scope": "entity.name.namespace",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -557,7 +557,7 @@
       "name": "Language variables",
       "scope": "variable.language",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -571,7 +571,7 @@
       "name": "Java Imports",
       "scope": "import.storage.java",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -604,21 +604,21 @@
       "name": "Classes",
       "scope": "entity.name.type.namespace",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
       "name": "Classes",
       "scope": "support.class,entity.name.type.class",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
       "name": "Class name",
       "scope": "entity.name.class.identifier.namespace.type",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -629,7 +629,7 @@
         "variable.other.class.ts"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -643,7 +643,7 @@
       "name": "Type Name",
       "scope": "entity.name.type",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -692,7 +692,7 @@
       "name": "Java Storage",
       "scope": "token.storage.type.java",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -741,7 +741,7 @@
       "name": "Inherited Class",
       "scope": "entity.other.inherited-class",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -841,7 +841,7 @@
       "name": "Bold",
       "scope": "punctuation.definition.bold",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1077,7 +1077,7 @@
       "name": "use statement for other classes",
       "scope": "support.other.namespace.use.php,support.other.namespace.use-as.php,support.other.namespace.php,entity.other.alias.php,meta.interface.php",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1112,14 +1112,14 @@
       "name": "php illegal.non-null-typehinted",
       "scope": "invalid.illegal.non-null-typehinted.php",
       "settings": {
-        "foreground": "#f44747"
+        "foreground": "#f87171"
       }
     },
     {
       "name": "php types",
       "scope": "storage.type.php,meta.other.type.phpdoc.php,keyword.other.type.php,keyword.other.array.phpdoc.php",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1259,7 +1259,7 @@
       "name": "ts primitive/builtin types",
       "scope": "support.type.primitive.ts,support.type.builtin.ts,support.type.primitive.tsx,support.type.builtin.tsx",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1273,7 +1273,7 @@
       "name": "cs storage type",
       "scope": "storage.type.cs",
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1298,7 +1298,7 @@
     {
       "scope": "token.error-token",
       "settings": {
-        "foreground": "#f44747"
+        "foreground": "#f87171"
       }
     },
     {
@@ -1351,7 +1351,7 @@
         "support.type.primitive"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1423,7 +1423,7 @@
         "keyword.operator.assignment.go"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1442,7 +1442,7 @@
         "entity.name.package.go"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1497,7 +1497,7 @@
         "entity.global.clojure"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1552,7 +1552,7 @@
         "source.makefile"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1561,7 +1561,7 @@
         "storage.modifier.import.groovy"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1597,7 +1597,7 @@
         "support.variable.semantic.hlsl"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1630,7 +1630,7 @@
         "support.type.vb.asp"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1639,7 +1639,7 @@
         "entity.name.function.xi"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1758,7 +1758,7 @@
         "entity.name.scope-resolution.function.definition"
       ],
       "settings": {
-        "foreground": "#059669"
+        "foreground": "#10b981"
       }
     },
     {
@@ -1785,7 +1785,7 @@
       "scope": "comment,punctuation.definition.comment",
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#757575"
+        "foreground": "#a8a8a8"
       }
     },
     {
@@ -1911,7 +1911,7 @@
     "editorLineNumber.foreground": "#808080",
     "editorCursor.foreground": "#aeafad",
     "editorCursor.background": "#000000",
-    "editor.selectionBackground": "#264f78",
+    "editor.selectionBackground": "#1e344a",
     "editor.inactiveSelectionBackground": "#3a3d4180",
     "editorWhitespace.foreground": "#e3e4e229",
     "editor.selectionHighlightBackground": "#add6ff26",
