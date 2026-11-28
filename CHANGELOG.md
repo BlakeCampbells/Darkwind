@@ -2,7 +2,7 @@
 
 Notable changes to Darkwind are recorded here.
 
-## [1.0.5] - Unreleased
+## [1.0.5] - 2026-11-28
 
 - Brightened italic comments for better contrast in the editor and in selections.
 - Improved contrast for emerald syntax and invalid tokens.
