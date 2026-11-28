@@ -123,7 +123,7 @@ function luminance(color) {
   return 0.2126 * red + 0.7152 * green + 0.0722 * blue;
 }
 
-test('comments, library variables, and invalid tokens meet 4.5:1 contrast in common editor states', () => {
+test('comments, emerald syntax, and invalid tokens meet 4.5:1 contrast in common editor states', () => {
   const editor = rgb(theme.colors['editor.background']);
   const backgrounds = {
     editor,
@@ -134,6 +134,7 @@ test('comments, library variables, and invalid tokens meet 4.5:1 contrast in com
   const foregrounds = Object.fromEntries([
     'comment,punctuation.definition.comment',
     'comment markup.link',
+    'support.class,entity.name.type.class',
     'invalid.illegal.non-null-typehinted.php',
     'token.error-token',
   ].map((scope) => [scope, theme.tokenColors.find((rule) => rule.scope === scope).settings.foreground]));
