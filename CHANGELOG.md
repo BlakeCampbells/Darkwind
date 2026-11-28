@@ -2,6 +2,12 @@
 
 Notable changes to Darkwind are recorded here.
 
+## [1.0.5] - Unreleased
+
+- Brightened italic comments for better contrast in the editor and in selections.
+- Improved contrast for emerald syntax and invalid tokens.
+- Darkened the focused selection to make selected code easier to read.
+
 ## [1.0.4] - 2026-11-19
 
 - The README now credits Blake Campbell. The credit and the extension homepage both link to the Darkwind entry on his Uses page.
