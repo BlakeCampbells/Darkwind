@@ -102,3 +102,49 @@ test('selection, merge, and minimap overlays remain visible and translucent', ()
     assert.ok(alpha > 0 && alpha < 255, `${key} must be visible without being opaque`);
   }
 });
+
+function rgb(hex) {
+  const channels = hex.slice(1);
+  const expanded = channels.length <= 4 ? channels.replace(/./g, (channel) => channel.repeat(2)) : channels;
+  return expanded.match(/../g).map((channel) => Number.parseInt(channel, 16));
+}
+
+function composite([red, green, blue, opacity = 255], background) {
+  const alpha = opacity / 255;
+  return [red, green, blue].map((channel, index) =>
+    Math.round(alpha * channel + (1 - alpha) * background[index]));
+}
+
+function luminance(color) {
+  const [red, green, blue] = color.map((channel) => {
+    const srgb = channel / 255;
+    return srgb <= 0.04045 ? srgb / 12.92 : ((srgb + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * red + 0.7152 * green + 0.0722 * blue;
+}
+
+test('comments, library variables, and invalid tokens meet 4.5:1 contrast in common editor states', () => {
+  const editor = rgb(theme.colors['editor.background']);
+  const backgrounds = {
+    editor,
+    'active line': composite(rgb(theme.colors['editor.lineHighlightBackground']), editor),
+    'focused selection': composite(rgb(theme.colors['editor.selectionBackground']), editor),
+    'inactive selection': composite(rgb(theme.colors['editor.inactiveSelectionBackground']), editor),
+  };
+  const foregrounds = Object.fromEntries([
+    'comment,punctuation.definition.comment',
+    'comment markup.link',
+    'invalid.illegal.non-null-typehinted.php',
+    'token.error-token',
+  ].map((scope) => [scope, theme.tokenColors.find((rule) => rule.scope === scope).settings.foreground]));
+  const libraryVariable = theme.semanticTokenColors['variable.defaultLibrary'];
+  foregrounds['variable.defaultLibrary'] = typeof libraryVariable === 'string' ? libraryVariable : libraryVariable.foreground;
+
+  for (const [token, foreground] of Object.entries(foregrounds)) {
+    for (const [state, background] of Object.entries(backgrounds)) {
+      const colors = [luminance(composite(rgb(foreground), background)), luminance(background)];
+      const ratio = (Math.max(...colors) + 0.05) / (Math.min(...colors) + 0.05);
+      assert.ok(ratio >= 4.5, `${token} on ${state} has ${ratio.toFixed(2)}:1 contrast`);
+    }
+  }
+});
